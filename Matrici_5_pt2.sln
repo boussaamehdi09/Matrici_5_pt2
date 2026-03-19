@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Matrici_5_pt2", "Matrici_5_pt2.csproj", "{4F1E6BE3-2A57-4C80-B7F3-C5266A9308EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F1E6BE3-2A57-4C80-B7F3-C5266A9308EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F1E6BE3-2A57-4C80-B7F3-C5266A9308EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F1E6BE3-2A57-4C80-B7F3-C5266A9308EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F1E6BE3-2A57-4C80-B7F3-C5266A9308EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA351392-F078-4EE9-86FE-0D144E4CDD11}
+	EndGlobalSection
+EndGlobal
